@@ -58,7 +58,7 @@ pipeline {
         }
 
         failure {
-            echo 'Pipeline failed. Check the Console Output.'
+            echo 'Pipeline failed. Check the Console Output'
         }
     }
 }
